@@ -1,3 +1,8 @@
+# v2.2096 - 2026-12-23
+Optimized game .apk file size
+Removed In Game Mod cannot Remove file With Uninstall
+Integrated INT in NeoNative for Create Cocos SaveData if use Safe Mode
+
 # 2026-11-17
 Only Textures For HD and UHD / -removed -* (CD)
 The "classes.dex" files of the Launcher for Android have been fixed
